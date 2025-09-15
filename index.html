@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Marketplace</h1>
+        <div class="cart-container" onclick="toggleCart()">
+            <span id="cart-count">0</span>
+            🛒
+        </div>
+    </header>
+
+    <!-- Input Pencarian -->
+    <div class="search-container">
+        <input type="text" id="search-bar" placeholder="Cari produk..." onkeyup="searchProduct()">
+    </div>
+
+    <div id="cart" class="hidden">
+        <h2>Keranjang</h2>
+        <ul id="cart-items"></ul>
+        <p>Total: Rp <span id="cart-total">0</span></p>
+        <button onclick="checkout()">Bayar</button>
+    </div>
+
+    <div class="products" id="product-list">
+        <div class="product">
+            <img src="bola.jpg" alt="nike zoom">
+            <h3 class="product-name">nike zoom</h3>
+            <p>Rp 1.000.000</p>
+            <button onclick="addToCart('nike zoom', 1000000)">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product">
+            <img src="varsity.jpg" alt="Produk 2">
+            <h3 class="product-name">varsity</h3>
+            <p>Rp 150.000</p>
+            <button onclick="addToCart('varsity', 150000)">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product">
+            <img src="musang.jpg" alt="samba">
+            <h3 class="product-name">musang birahi</h3>
+            <p>Rp 2.000.000</p>
+            <button onclick="addToCart('musang birahi', 2000000)">Tambah ke Keranjang</button>
+        </div>
+        
+        <div class="product">
+            <img src="samba hitam.jpg" alt="samba">
+            <h3 class="product-name">samba</h3>
+            <p>Rp 2.000.000</p>
+            <button onclick="addToCart('samba', 2000000)">Tambah ke Keranjang</button>
+        </div>
+        
+        <div class="product">
+            <img src="jersey.jpg" alt="jersey">
+            <h3 class="product-name">jersey timnas</h3>
+            <p>Rp 1.000.000</p>
+            <button onclick="addToCart('jersey', 1000000)">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product">
+            <img src="hoodie.jpeg" alt="foto produk">
+            <h3 class="product-name">hoodie</h3>
+            <p>Rp 1.000.000</p>
+            <button onclick="addToCart('hoodie', 15000)">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product">
+            <img src="t-shirt.jpeg" alt="foto produk">
+            <h3 class="product-name">t-shirt</h3>
+            <p>Rp 100.00</p>
+            <button onclick="addToCart('t-shirt', 10000)">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product">
+            <img src="bola.jpg" alt="foto produk">
+            <h3 class="product-name">nama produk</h3>
+            <p>Rp 0.000.000</p>
+            <button onclick="addToCart('nama produk', 5000000)">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product">
+            <img src="varsity.jpg" alt="foto produk">
+            <h3 class="product-name">nama produk</h3>
+            <p>Rp 0.000.000</p>
+            <button onclick="addToCart('nama produk', 6000000)">Tambah ke Keranjang</button>
+        </div>
+    </div>
+
+</body>
+</html>
